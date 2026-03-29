@@ -1,0 +1,63 @@
+// ─── Цвета ────────────────────────────────────────────────────────────────────
+:root {
+  --color-primary:       #1B6B34;
+  --color-primary-dark:  #145228;
+  --color-primary-light: #2d8b47;
+  --color-accent:        #F5A623;
+  --color-accent-dark:   #d48a0f;
+  --color-text:          #1a1a2e;
+  --color-text-muted:    #6b7280;
+  --color-bg:            #ffffff;
+  --color-bg-light:      #f8faf9;
+  --color-bg-gray:       #f3f4f6;
+  --color-border:        #e5e7eb;
+  --color-white:         #ffffff;
+  --color-success:       #22c55e;
+  --color-error:         #ef4444;
+  --color-overlay:       rgba(0, 0, 0, 0.55);
+
+  // Типографика
+  --font-family:   'Inter', system-ui, -apple-system, sans-serif;
+  --font-size-xs:  0.75rem;
+  --font-size-sm:  0.875rem;
+  --font-size-md:  1rem;
+  --font-size-lg:  1.125rem;
+  --font-size-xl:  1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.875rem;
+  --font-size-4xl: 2.25rem;
+  --font-size-5xl: 3rem;
+
+  // Скругления
+  --radius-sm:  8px;
+  --radius-md:  12px;
+  --radius-lg:  16px;
+  --radius-xl:  20px;
+  --radius-full: 9999px;
+
+  // Тени
+  --shadow-sm:  0 1px 3px rgba(0,0,0,.08), 0 1px 2px rgba(0,0,0,.06);
+  --shadow-md:  0 4px 16px rgba(0,0,0,.10);
+  --shadow-lg:  0 8px 32px rgba(0,0,0,.14);
+  --shadow-card: 0 2px 12px rgba(27,107,52,.10);
+
+  // Переходы
+  --transition-fast:   150ms ease;
+  --transition-base:   250ms ease;
+  --transition-slow:   400ms ease;
+
+  // Контейнер
+  --container-max:     1200px;
+  --container-padding: 1rem;
+
+  // Z-index
+  --z-header:  100;
+  --z-modal:   200;
+  --z-toast:   300;
+}
+
+// SCSS-переменные (для использования внутри миксинов)
+$bp-sm:  576px;
+$bp-md:  768px;
+$bp-lg:  992px;
+$bp-xl:  1200px;

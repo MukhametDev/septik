@@ -1,0 +1,61 @@
+// ─── Keyframes ────────────────────────────────────────────────────────────────
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: translateY(0);    }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(.92); }
+  to   { opacity: 1; transform: scale(1);   }
+}
+
+// ─── Scroll-анимации через IntersectionObserver ────────────────────────────────
+.js-animate {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+
+  &.animated {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+// Задержки для каскадной анимации в grid
+@for $i from 1 through 8 {
+  .js-animate:nth-child(#{$i}) {
+    transition-delay: #{($i - 1) * 0.08}s;
+  }
+}
+
+// Отдельные элементы с переопределением задержки
+.js-animate--delay-1 { transition-delay: 0.1s !important; }
+.js-animate--delay-2 { transition-delay: 0.2s !important; }
+.js-animate--delay-3 { transition-delay: 0.3s !important; }
+.js-animate--delay-4 { transition-delay: 0.4s !important; }
+
+// Анимация появления слева
+.js-animate--left {
+  transform: translateX(-28px);
+  &.animated { transform: none; }
+}
+
+// Анимация появления справа
+.js-animate--right {
+  transform: translateX(28px);
+  &.animated { transform: none; }
+}
+
+// Для пользователей с prefers-reduced-motion
+@media (prefers-reduced-motion: reduce) {
+  .js-animate {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
